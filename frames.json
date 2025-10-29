@@ -1,0 +1,991 @@
+[
+  {
+    "id": "junji-ito",
+    "top": 10.334389140271494,
+    "left": 6.847457627118644,
+    "width": 17.93050847457627,
+    "height": 9.823529411764707,
+    "meta": {
+      "title": "Junji Ito",
+      "author": "Junji Ito",
+      "volumes": [
+        {
+          "num": 1,
+          "title": "Das Katzentagebuch",
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 2,
+          "title": "Fragments of Horror",
+          "price": "18,00 €",
+          "date": ""
+        },
+        {
+          "num": 3,
+          "title": "Frankenstein",
+          "price": "24,00 €",
+          "date": ""
+        },
+        {
+          "num": 4,
+          "title": "Groaning Drain",
+          "price": "25,00 €",
+          "date": ""
+        },
+        {
+          "num": 5,
+          "title": "Gyo",
+          "price": "24,00 €",
+          "date": ""
+        },
+        {
+          "num": 6,
+          "title": "Lovesickness",
+          "price": "24,00 €",
+          "date": ""
+        },
+        {
+          "num": 7,
+          "title": "No longer Human",
+          "price": "32,00 €",
+          "date": ""
+        },
+        {
+          "num": 8,
+          "title": "Remina",
+          "price": "18,00 €",
+          "date": ""
+        },
+        {
+          "num": 9,
+          "title": "Sensor",
+          "price": "18,00 €",
+          "date": ""
+        },
+        {
+          "num": 10,
+          "title": "Shiver",
+          "price": "25,00 €",
+          "date": ""
+        },
+        {
+          "num": 11,
+          "title": "The Liminal Zone 1",
+          "price": "16,00 €",
+          "date": ""
+        },
+        {
+          "num": 12,
+          "title": "The Liminal Zone 2",
+          "price": "16,00 €",
+          "date": ""
+        },
+        {
+          "num": 13,
+          "title": "Tomb Town",
+          "price": "25,00 €",
+          "date": ""
+        },
+        {
+          "num": 14,
+          "title": "Tomie",
+          "price": "36,00 €",
+          "date": ""
+        },
+        {
+          "num": 15,
+          "title": "Uzumaki",
+          "price": "28,00 €",
+          "date": ""
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "attack-on-titan",
+    "top": 9.389140271493213,
+    "left": 28.47966101694915,
+    "width": 15.6,
+    "height": 10.650678733031675,
+    "meta": {
+      "title": "Attack on Titan",
+      "author": "Hajime Isayama",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 2,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 3,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 4,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 5,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 6,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 7,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 8,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 9,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 10,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 11,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 12,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 13,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 14,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 15,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 16,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 17,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 18,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 19,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 20,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 21,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 22,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 23,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 24,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 25,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 26,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 27,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 28,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 29,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 30,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 31,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 32,
+          "price": "6,00 €",
+          "date": ""
+        },
+        {
+          "num": 33,
+          "price": "7,00 €",
+          "date": ""
+        },
+        {
+          "num": 34,
+          "price": "6,00 €",
+          "date": ""
+        }
+      ],
+      "extras": [
+        "No Regrets",
+        "Character Guide",
+        "The Harsh Mistress of the City"
+      ]
+    }
+  },
+  {
+    "id": "dorohedoro",
+    "top": 7.550678733031674,
+    "left": 50.293220338983055,
+    "width": 14.613559322033899,
+    "height": 12.410407239819005,
+    "meta": {
+      "title": "Dorohedoro",
+      "author": "Q Hayashida",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "15,00 €",
+          "date": "5.8.2021"
+        },
+        {
+          "num": 2,
+          "price": "15,00 €",
+          "date": "7.10.2021"
+        },
+        {
+          "num": 3,
+          "price": "15,00 €",
+          "date": "13.1.2022"
+        },
+        {
+          "num": 4,
+          "price": "15,00 €",
+          "date": "3.2.2022"
+        },
+        {
+          "num": 5,
+          "price": "15,00 €",
+          "date": "7.4.2022"
+        },
+        {
+          "num": 6,
+          "price": "15,00 €",
+          "date": "2.6.2022"
+        },
+        {
+          "num": 7,
+          "price": "15,00 €",
+          "date": "4.8.2022"
+        },
+        {
+          "num": 8,
+          "price": "18,00 €",
+          "date": "6.10.2022"
+        },
+        {
+          "num": 9,
+          "price": "18,00 €",
+          "date": "1.12.2022"
+        },
+        {
+          "num": 10,
+          "price": "20,00 €",
+          "date": "9.2.2023"
+        },
+        {
+          "num": 11,
+          "price": "20,00 €",
+          "date": "4.5.2023"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "homunculus",
+    "top": 8.91131221719457,
+    "left": 68.91694915254237,
+    "width": 12.196610169491526,
+    "height": 10.285972850678732,
+    "meta": {
+      "title": "Homunculus",
+      "author": "Hideo Yamamoto",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 2,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 3,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 4,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 5,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 6,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 7,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 8,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 9,
+          "price": "12,00 €",
+          "date": ""
+        },
+        {
+          "num": 10,
+          "price": "12,00 €",
+          "date": ""
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "berserk",
+    "top": 9.56787330316742,
+    "left": 84.4322033898305,
+    "width": 10.147457627118644,
+    "height": 8.576018099547511,
+    "meta": {
+      "title": "Berserk Ultimative",
+      "author": "Kentaro Miura",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "19,00 €",
+          "date": "23.4.2019"
+        },
+        {
+          "num": 2,
+          "price": "19,00 €",
+          "date": "25.6.2019"
+        },
+        {
+          "num": 3,
+          "price": "19,00 €",
+          "date": "24.9.2019"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "akame-ga-kill",
+    "top": 22.812217194570135,
+    "left": 6.538983050847458,
+    "width": 9.70677966101695,
+    "height": 7.512669683257919,
+    "meta": {
+      "title": "Akame ga Kill",
+      "author": "Takahiro / Tetsuya Tashiro",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "9,00 €",
+          "date": "4.5.2016"
+        },
+        {
+          "num": 2,
+          "price": "9,00 €",
+          "date": "1.7.2016"
+        },
+        {
+          "num": 3,
+          "price": "6,00 €",
+          "date": "1.9.2016"
+        },
+        {
+          "num": 4,
+          "price": "9,00 €",
+          "date": "3.11.2016"
+        },
+        {
+          "num": 5,
+          "price": "9,00 €",
+          "date": "12.1.2017"
+        },
+        {
+          "num": 6,
+          "price": "9,00 €",
+          "date": "2.3.2017"
+        },
+        {
+          "num": 7,
+          "price": "9,00 €",
+          "date": "4.5.2017"
+        },
+        {
+          "num": 8,
+          "price": "9,00 €",
+          "date": "29.6.2017"
+        },
+        {
+          "num": 9,
+          "price": "9,00 €",
+          "date": "7.9.2017"
+        },
+        {
+          "num": 10,
+          "price": "6,00 €",
+          "date": "2.11.2017"
+        },
+        {
+          "num": 11,
+          "price": "6,00 €",
+          "date": "11.1.2018"
+        },
+        {
+          "num": 12,
+          "price": "6,00 €",
+          "date": "1.3.2018"
+        },
+        {
+          "num": 13,
+          "price": "9,00 €",
+          "date": "3.5.2018"
+        },
+        {
+          "num": 14,
+          "price": "6,00 €",
+          "date": "5.7.2018"
+        },
+        {
+          "num": 15,
+          "price": "6,00 €",
+          "date": "6.9.2018"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "chainsaw-man",
+    "top": 22.90361990950226,
+    "left": 20.698305084745762,
+    "width": 18.061016949152542,
+    "height": 9.648868778280544,
+    "meta": {
+      "title": "Chainsaw Man",
+      "author": "Tatsuki Fujimoto",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 2,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 3,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 4,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 5,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 6,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 7,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 8,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 9,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 10,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 11,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 12,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 13,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 14,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 15,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 16,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 17,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 18,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 19,
+          "price": "8,00 €",
+          "date": ""
+        },
+        {
+          "num": 20,
+          "price": "8,00 €",
+          "date": "5.8.2025"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "dai-dark",
+    "top": 21.787330316742082,
+    "left": 42.452542372881354,
+    "width": 14.713559322033898,
+    "height": 11.927601809954751,
+    "meta": {
+      "title": "Dai Dark",
+      "author": "Q Hayashida",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "10,00 €",
+          "date": "4.5.2023"
+        },
+        {
+          "num": 2,
+          "price": "10,00 €",
+          "date": "1.6.2023"
+        },
+        {
+          "num": 3,
+          "price": "10,00 €",
+          "date": "3.8.2023"
+        },
+        {
+          "num": 4,
+          "price": "10,00 €",
+          "date": "2.11.2023"
+        },
+        {
+          "num": 5,
+          "price": "10,00 €",
+          "date": "8.2.2024"
+        },
+        {
+          "num": 6,
+          "price": "10,00 €",
+          "date": "2.5.2024"
+        },
+        {
+          "num": 7,
+          "price": "10,00 €",
+          "date": "1.8.2024"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "after-god",
+    "top": 22.23393665158371,
+    "left": 60.04237288135593,
+    "width": 18.11864406779661,
+    "height": 9.737556561085974,
+    "meta": {
+      "title": "After God",
+      "author": "Sanki Akano",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "10,00 €",
+          "date": "30.10.2023"
+        },
+        {
+          "num": 2,
+          "price": "10,00 €",
+          "date": "15.1.2024"
+        },
+        {
+          "num": 3,
+          "price": "10,00 €",
+          "date": "11.3.2024"
+        },
+        {
+          "num": 4,
+          "price": "10,00 €",
+          "date": "10.6.2024"
+        },
+        {
+          "num": 5,
+          "price": "10,00 €",
+          "date": "26.8.2024"
+        },
+        {
+          "num": 6,
+          "price": "10,00 €",
+          "date": "11.11.2024"
+        },
+        {
+          "num": 7,
+          "price": "10,00 €",
+          "date": "17.3.2025"
+        },
+        {
+          "num": 8,
+          "price": "10,00 €",
+          "date": "14.7.2025"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "leviathan",
+    "top": 21.246153846153845,
+    "left": 82.00508474576272,
+    "width": 13.184745762711865,
+    "height": 10.90950226244344,
+    "meta": {
+      "title": "Leviathan",
+      "author": "Shiro Kuroi",
+      "volumes": [
+        {
+          "num": "1–3 Box",
+          "price": "36,00 €",
+          "date": "2.2.2025"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "the-killer-inside",
+    "top": 33.08778280542986,
+    "left": 5.622033898305085,
+    "width": 12.266101694915255,
+    "height": 9.795927601809954,
+    "meta": {
+      "title": "The Killer Inside",
+      "author": "Hajime Inoryu / Shota Ito",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "7,00 €",
+          "date": "3.8.2021"
+        },
+        {
+          "num": 2,
+          "price": "7,00 €",
+          "date": "28.9.2021"
+        },
+        {
+          "num": 3,
+          "price": "7,00 €",
+          "date": "30.11.2021"
+        },
+        {
+          "num": 4,
+          "price": "7,00 €",
+          "date": "1.2.2022"
+        },
+        {
+          "num": 5,
+          "price": "7,00 €",
+          "date": "22.3.2022"
+        },
+        {
+          "num": 6,
+          "price": "7,00 €",
+          "date": "28.6.2022"
+        },
+        {
+          "num": 7,
+          "price": "7,00 €",
+          "date": "26.9.2022"
+        },
+        {
+          "num": 8,
+          "price": "7,00 €",
+          "date": "9.1.2023"
+        },
+        {
+          "num": 9,
+          "price": "7,00 €",
+          "date": "28.3.2023"
+        },
+        {
+          "num": 10,
+          "price": "7,00 €",
+          "date": "27.6.2023"
+        },
+        {
+          "num": 11,
+          "price": "7,00 €",
+          "date": "26.9.2023"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "yakuza-goes-hausmann",
+    "top": 34.865610859728505,
+    "left": 21.459322033898303,
+    "width": 13.194915254237287,
+    "height": 10.683257918552037,
+    "meta": {
+      "title": "Yakuza goes Hausmann",
+      "author": "Kousuke Oono",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "7,00 €",
+          "date": "26.11.2019"
+        },
+        {
+          "num": 2,
+          "price": "7,00 €",
+          "date": "30.3.2020"
+        },
+        {
+          "num": 3,
+          "price": "7,00 €",
+          "date": "28.7.2020"
+        },
+        {
+          "num": 4,
+          "price": "7,00 €",
+          "date": "22.12.2020"
+        },
+        {
+          "num": 5,
+          "price": "7,00 €",
+          "date": "1.6.2021"
+        },
+        {
+          "num": 6,
+          "price": "7,00 €",
+          "date": "30.11.2022"
+        },
+        {
+          "num": 7,
+          "price": "7,00 €",
+          "date": "3.5.2022"
+        },
+        {
+          "num": 8,
+          "price": "7,00 €",
+          "date": "29.11.2022"
+        },
+        {
+          "num": 9,
+          "price": "7,00 €",
+          "date": "2.5.2023"
+        },
+        {
+          "num": 10,
+          "price": "7,00 €",
+          "date": "24.10.2023"
+        },
+        {
+          "num": 11,
+          "price": "7,00 €",
+          "date": "27.2.2024"
+        },
+        {
+          "num": 12,
+          "price": "7,00 €",
+          "date": "27.8.2024"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "death-note",
+    "top": 35.98371040723982,
+    "left": 38.505084745762716,
+    "width": 13.410169491525425,
+    "height": 9.92579185520362,
+    "meta": {
+      "title": "Death Note ALL-in-One",
+      "author": "Tsugumi Ohba / Takeshi Obata",
+      "volumes": [
+        {
+          "num": "ALLin1",
+          "price": "50,00 €",
+          "date": "8.11.2023"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "search-destroy",
+    "top": 34.8262443438914,
+    "left": 59.43728813559322,
+    "width": 14.989830508474576,
+    "height": 8.912669683257917,
+    "meta": {
+      "title": "Search and Destroy",
+      "author": "Atsushi Kaneko",
+      "volumes": [
+        {
+          "num": 1,
+          "price": "15,00 €",
+          "date": "1.12.2020"
+        },
+        {
+          "num": 2,
+          "price": "15,00 €",
+          "date": "4.5.2021"
+        },
+        {
+          "num": 3,
+          "price": "18,00 €",
+          "date": "31.8.2021"
+        }
+      ],
+      "extras": []
+    }
+  },
+  {
+    "id": "museum",
+    "top": 34.68778280542986,
+    "left": 78.06101694915255,
+    "width": 16.545762711864406,
+    "height": 8.992307692307692,
+    "meta": {
+      "title": "Museum",
+      "author": "Ryousuke Tomoe",
+      "volumes": [
+        {
+          "num": "Sammelband 1",
+          "price": "36,00 €",
+          "date": "26.9.2023"
+        }
+      ],
+      "extras": []
+    }
+  }
+]
